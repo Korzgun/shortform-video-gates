@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shortform-video-gates"
+version = "0.1.0"
+description = "Pre-render asset resolution gates, A/V loudness verification, and Instagram/Meta Reels MP4 compliance transcoder"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+shortform-video-gates = "shortform_video_gates.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["shortform_video_gates*"]
