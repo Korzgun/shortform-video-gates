@@ -1,5 +1,7 @@
 # shortform-video-gates
 
+**[English](README.md) · [Türkçe](README.tr.md)**
+
 Zero-dependency Python + FFmpeg/FFprobe quality gates for vertical short-form video pipelines and Meta/Instagram Reels publishing.
 
 ## Gates Included
